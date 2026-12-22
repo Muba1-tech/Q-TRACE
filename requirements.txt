@@ -19,6 +19,7 @@ networkx==3.4.2
 plotly==5.23.0
 matplotlib==3.9.4
 streamlit==1.38.0
+pyarrow==18.1.0
 Flask==3.0.3
 
 # Persistence
