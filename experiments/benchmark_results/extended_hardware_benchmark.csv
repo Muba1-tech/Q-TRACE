@@ -1,0 +1,5 @@
+algorithm,qpu_profile,swaps_inserted,routed_tv,routed_dd_tv,routed_success,routed_dd_success
+bell_state,ibm_5q_heavy_hex_slice,0,0.04296875,0.05859375,0.95703125,0.96875
+ghz_state,ibm_5q_heavy_hex_slice,0,0.06640625,0.0703125,0.93359375,0.93359375
+qaoa_maxcut,ibm_5q_heavy_hex_slice,1,0.04296875,0.140625,0.9609375,0.9453125
+qec_repetition_code,ibm_5q_heavy_hex_slice,5,0.3203125,0.3671875,0.6796875,0.6328125

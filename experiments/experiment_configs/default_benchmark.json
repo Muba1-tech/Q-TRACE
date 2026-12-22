@@ -1,0 +1,14 @@
+{
+  "shots": 1024,
+  "seed": 42,
+  "num_verification_seeds": 3,
+  "noise_type": "composite",
+  "noise_strength": 0.05,
+  "algorithms": [
+    {"algorithm": "bell_state", "num_qubits": 2, "redundant_pattern": true},
+    {"algorithm": "ghz_state", "num_qubits": 3, "redundant_pattern": true},
+    {"algorithm": "grover_search", "num_qubits": 3, "redundant_pattern": true},
+    {"algorithm": "deutsch_jozsa", "num_qubits": 3, "redundant_pattern": true},
+    {"algorithm": "quantum_fourier_transform", "num_qubits": 3, "redundant_pattern": true}
+  ]
+}

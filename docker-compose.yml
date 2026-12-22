@@ -1,0 +1,21 @@
+services:
+  qtrace-ui:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      - QTRACE_DATABASE_URL=sqlite:////app/data/qtrace.db
+    volumes:
+      - ./data:/app/data
+      - ./reports/output:/app/reports/output
+
+  qtrace-api:
+    build: .
+    command: ["python", "-m", "api.server"]
+    ports:
+      - "8000:8000"
+    environment:
+      - QTRACE_DATABASE_URL=sqlite:////app/data/qtrace.db
+    volumes:
+      - ./data:/app/data
+      - ./reports/output:/app/reports/output
